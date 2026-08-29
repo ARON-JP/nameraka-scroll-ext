@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Smooth Scroll",
+  "version": "1.0",
+  "description": "Smooth scrolling on every website",
+  "permissions": [],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}
